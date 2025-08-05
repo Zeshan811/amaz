@@ -1,0 +1,15 @@
+* {
+  background-color: antiquewhite;
+  font: 100;
+  color: white;
+  box-sizing: border-box;
+}
+.box {
+  height: 100px;
+  width: 100px;
+  background-color: blue;
+  text-align: center;
+  /*text-decoration: line-through;*/
+  margin: 5px, 5px, 5px, 5px;
+  padding: 5px, 5px, 5px, 5px;
+}

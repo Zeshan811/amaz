@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forms and Input tags</title>
+    <link rel="stylesheet" href="tut8.css" />
+  </head>
+  <body>
+    <h2>Practise form in html</h2>
+    <!-- we create form by form tag and in form we have action where backend open -->
+    <!-- in form we have several input tags for text ids and have label to label the input box  -->
+    <form action="backend.php">
+      <div>
+        <label for="name">Name:</label>
+        <input type="text" name="myname" id="name" />
+      </div>
+      <br />
+      <div>
+        <label for="role">Role:</label>
+        <input type="text" name="role" id="role" />
+      </div>
+      <br />
+      <div>
+        <label for="email">Email:</label>
+        <input
+          type="email"
+          placeholder="vohra@gmail.com"
+          name="email"
+          id="email"
+        />
+      </div>
+      <br />
+      <div>
+        <label for="date">Date:</label>
+        <input type="date" id="date" />
+      </div>
+      <br />
+      <div>
+        <label for="no">Bonus:</label>
+        <input type="number" id="no" />
+      </div>
+      <br />
+      <div class="wer">Are u eligible?<input type="checkbox" /></div>
+      <br />
+      <div class="wer">
+        Gender: Male<input type="radio" name="gender" />Female
+        <input type="radio" name="gender" />Other
+        <input type="radio" name="gender" id="wer" />
+      </div>
+      <br />
+      <label for="time">Enter time</label>
+      <br />
+      <div>
+        <input type="time" name="time" id="time" />
+      </div>
+      <br />
+      <label for="te">Write about yourself</label>
+      <div>
+        <textarea
+          name="mytext"
+          placeholder="plz give ur feedback "
+          col="30"
+          rows="10"
+          id="te"
+        ></textarea>
+      </div>
+      <div>
+        <label for="car">car</label>
+        <select name="mycar" id="car">
+          <option value="meh">mehran</option>
+          <option value="al">alto</option>    
+        </select>
+        </select>
+      </div>
+      <br />
+      <div>
+        <input type="Submit" value="Submit now" />
+        <input type="reset" value="Reset now" />
+      </div>
+    </form>
+  </body>
+</html>
+
+<!-- iframe to add videos or another sites in our pages (working website add) -->
+<!-- <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/ESnrn1kAD4E?si=BRJ_NBXkcefvtzI1"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe> -->
+<!-- <video
+      width="500"
+      height="500"
+      src="WhatsApp Video 2024-07-24 at 10.01.23_9d42055a.mp4"
+      controls
+    ></video> -->
